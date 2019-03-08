@@ -9,3 +9,10 @@ v4l2-ctl --list-devices
 ***
 
 * HP Wide Vision FHD Camera
+
+* [LilBit, RGB-IR Camera](https://www.amazon.de/dp/B071R6ZV7Q/ref=psdc_430210031_t1_B071RD1SXH) (external USB) 
+ 
+System: Ubuntu 18.04 LTS + Kernel 4.19.27 (install required)  
+needed: [QT_X11_NO_MITSHM=1 in /etc/environment](https://github.com/boltgolt/howdy/issues/23)  
+registered as: ID 0408:7090 Quanta Computer, Inc. 
+
