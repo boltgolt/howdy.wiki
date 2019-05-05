@@ -16,3 +16,6 @@ System: Ubuntu 18.04 LTS + Kernel 4.19.27 (install required)
 needed: [QT_X11_NO_MITSHM=1 in /etc/environment](https://github.com/boltgolt/howdy/issues/23)  
 registered as: ID 0408:7090 Quanta Computer, Inc. 
 
+* Lenovo ThinkPad P52 Integrated Camera (2019)
+System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
+
