@@ -19,3 +19,6 @@ registered as: ID 0408:7090 Quanta Computer, Inc.
 * Lenovo ThinkPad P52 Integrated Camera (2019)
 System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
 
+* Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)
+System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
+
