@@ -24,3 +24,6 @@ System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
 
 * Logitech BRIO
 System: Arch Linux with Kernel 5.1.16-arch1-1-ARCH
+
+* HP Wide Vision FHD Camera: HP W (HP Envy x360 bp108ng)
+System: Ubuntu 19.04 with Kernel 5.0.0-20-generic
