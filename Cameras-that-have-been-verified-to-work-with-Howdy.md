@@ -27,3 +27,6 @@ System: Arch Linux with Kernel 5.1.16-arch1-1-ARCH
 
 * HP Wide Vision FHD Camera: HP W (HP Envy x360 bp108ng)
 System: Ubuntu 19.04 with Kernel 5.0.0-20-generic
+
+* Lenovo Thinkpad X1 Tablet Gen 3 Integrated IR Camera
+System: Arch Linux with Kernel 5.2.0-1-ARCH
