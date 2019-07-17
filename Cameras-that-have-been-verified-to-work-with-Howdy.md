@@ -8,25 +8,31 @@ v4l2-ctl --list-devices
 
 ***
 
-* HP Wide Vision FHD Camera
+* **HP Wide Vision FHD Camera**
 
-* [LilBit, RGB-IR Camera](https://www.amazon.de/dp/B071R6ZV7Q/ref=psdc_430210031_t1_B071RD1SXH) (external USB) 
+* **[LilBit, RGB-IR Camera](https://www.amazon.de/dp/B071R6ZV7Q/ref=psdc_430210031_t1_B071RD1SXH) (external USB)** 
  
-System: Ubuntu 18.04 LTS + Kernel 4.19.27 (install required)  
+System: Ubuntu 18.04 LTS + Kernel 4.19.27 (install required)
+
 needed: [QT_X11_NO_MITSHM=1 in /etc/environment](https://github.com/boltgolt/howdy/issues/23)  
 registered as: ID 0408:7090 Quanta Computer, Inc. 
 
-* Lenovo ThinkPad P52 Integrated Camera (2019)
+* **Lenovo ThinkPad P52 Integrated Camera (2019)**
+
 System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
 
-* Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)
+* **Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)**
+
 System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
 
-* Logitech BRIO
+* **Logitech BRIO**
+
 System: Arch Linux with Kernel 5.1.16-arch1-1-ARCH
 
-* HP Wide Vision FHD Camera: HP W (HP Envy x360 bp108ng)
+* **HP Wide Vision FHD Camera: HP W (HP Envy x360 bp108ng)**
+
 System: Ubuntu 19.04 with Kernel 5.0.0-20-generic
 
-* Lenovo Thinkpad X1 Tablet Gen 3 Integrated IR Camera
+* **Lenovo Thinkpad X1 Tablet Gen 3 Integrated IR Camera**
+
 System: Arch Linux with Kernel 5.2.0-1-ARCH
