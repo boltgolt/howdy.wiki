@@ -36,3 +36,7 @@ System: Ubuntu 19.04 with Kernel 5.0.0-20-generic
 * **Lenovo Thinkpad X1 Tablet Gen 3 Integrated IR Camera**
 
 System: Arch Linux with Kernel 5.2.0-1-ARCH
+
+* **Dell XPS 13 9370 Intergrated IR Camera**
+
+System: Fedora 30 with Kernel 5.2.8-200.fc30.x86_64
