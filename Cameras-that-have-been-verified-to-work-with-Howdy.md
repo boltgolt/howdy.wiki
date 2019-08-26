@@ -44,3 +44,7 @@ System: Arch Linux with Kernel 5.2.0-1-ARCH
 * **Dell XPS 13 9370 Intergrated IR Camera**
 
 System: Fedora 30 with Kernel 5.2.8-200.fc30.x86_64
+
+* **Dell XPS 13 9380 Integrated Web Camera**
+
+System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
