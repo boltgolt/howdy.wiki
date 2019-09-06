@@ -25,6 +25,10 @@ System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
 
 System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
 
+* **Lenovo ThinkPad T490 Integrated IR Camera**
+
+System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
+
 * **Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)**
 
 System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
