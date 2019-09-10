@@ -21,6 +21,10 @@ registered as: ID 0408:7090 Quanta Computer, Inc.
 
 System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
 
+* **Lenovo ThinkPad P52 Integrated IR Camera (2018)**
+
+System: Arch Linux with Kernel 5.2.13-arch1-1-ARCH
+
 * **Lenovo ThinkPad T480 Integrated IR Camera**
 
 System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
