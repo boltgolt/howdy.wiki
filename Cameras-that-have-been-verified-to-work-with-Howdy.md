@@ -25,6 +25,8 @@ System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
 
 System: Arch Linux with Kernel 5.2.13-arch1-1-ARCH
 
+Config changes: `device_path = /dev/video2`, `dark_threshold = 80`, `force_mjpeg = true`
+
 * **Lenovo ThinkPad T480 Integrated IR Camera**
 
 System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
