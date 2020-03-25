@@ -58,3 +58,7 @@ System: Fedora 30 with Kernel 5.2.8-200.fc30.x86_64
 * **Dell XPS 13 9380 Integrated Web Camera**
 
 System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
+
+* **Logitech, Inc. Webcam C270** (non-IR camera)
+
+System: Ubuntu 19.10 with Kernel 5.3.0-generic
