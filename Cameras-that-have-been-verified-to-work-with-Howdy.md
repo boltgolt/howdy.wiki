@@ -62,3 +62,7 @@ System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
 * **Logitech, Inc. Webcam C270** (non-IR camera)
 
 System: Ubuntu 19.10 with Kernel 5.3.0-generic
+
+* **BisonCam,NB Pro: BisonCam,NB Pr** (non-IR camera)
+
+System: Ubuntu 18.04 with Kernel 5.3.0-generic
