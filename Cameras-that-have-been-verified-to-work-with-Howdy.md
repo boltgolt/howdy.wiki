@@ -66,3 +66,7 @@ System: Ubuntu 19.10 with Kernel 5.3.0-generic
 * **BisonCam,NB Pro: BisonCam,NB Pr** (non-IR camera)
 
 System: Ubuntu 18.04 with Kernel 5.3.0-generic
+
+* **Dell Inspiron 7370 Integrated IR Camera** 
+
+System: Manjaro with Kernel 5.6.8-1
