@@ -70,3 +70,7 @@ System: Ubuntu 18.04 with Kernel 5.3.0-generic
 * **Dell Inspiron 7370 Integrated IR Camera** 
 
 System: Manjaro with Kernel 5.6.8-1
+
+* **Dell Inspiron 5479 Integrated IR Camera**
+
+System: Ubuntu 20.04 with Kernel 5.4.0-33-generic
