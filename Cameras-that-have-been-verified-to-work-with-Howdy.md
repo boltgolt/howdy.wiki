@@ -59,6 +59,10 @@ System: Fedora 30 with Kernel 5.2.8-200.fc30.x86_64
 
 System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
 
+* ** Dell Latitude 5401 Integrad Web Camera**
+
+System: Ubuntu 20.04 LTS with 5.4.0-37-generic
+
 * **Logitech, Inc. Webcam C270** (non-IR camera)
 
 System: Ubuntu 19.10 with Kernel 5.3.0-generic
