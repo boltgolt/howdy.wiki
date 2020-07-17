@@ -61,7 +61,7 @@ System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
 
 * **Dell XPS 13 9300 (2020) Integrated Web Camera**
 
-System: Ubuntu 18.04.3 with Kernel 5.0.0-25-generic
+System: Manjaro Cinnamon with Kernel 5.7.0-3-MANJARO
 
 Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 
