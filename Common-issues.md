@@ -17,7 +17,7 @@ Some IR cameras only work at specific resolutions. Try running the following com
 v4l2-ctl -d DEVICE_PATH --list-formats-ext
 ```
 
-This command should list all available formats. For example, my cameras 340 by 340 resolution option is reported liek this:
+This command should list all available formats. For example, my cameras 340 by 340 resolution option is reported like this:
 
 ```
 Size: Discrete 340x340
