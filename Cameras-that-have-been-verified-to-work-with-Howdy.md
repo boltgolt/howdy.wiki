@@ -91,3 +91,7 @@ System: Ubuntu 20.04 with Kernel 5.4.0-33-generic
 System: Manjaro KDE with Kernel 5.4.52-1-MANJARO
 
 Config changes: `device_path = /dev/video2`, `frame_width = 360`, `frame_height = 360`, `ignore_closed_lid = false`,`dark_threshold = 80`
+
+* **Microsoft LifeCam HD-3000**
+
+System: Manjaro with Kernel 5.8.6-1-MANJARO works out of the box. 
