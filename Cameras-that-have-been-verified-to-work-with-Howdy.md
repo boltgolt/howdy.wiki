@@ -35,6 +35,14 @@ System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
 
 System: Ubuntu 18.04 LTS with Kernel 5.0.0-25-generic
 
+* **Lenovo Thinkpad T14s(AMD) Integrated IR Camera**
+
+System: Manjaro with Kernel 5.9.1-3-MANJARO
+
+Using the IR-Camera required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter) to enable the IR-Blaster.
+
+Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
+
 * **Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)**
 
 System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
