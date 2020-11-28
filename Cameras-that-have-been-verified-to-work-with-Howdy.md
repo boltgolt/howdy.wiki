@@ -109,3 +109,7 @@ System: Manjaro with Kernel 5.8.6-1-MANJARO works out of the box.
 System: Ubuntu 20.04.1 with Kernel 5.4.0-54-generic
 
 Config changes: `device_path = /dev/video0`
+
+* **Lenovo Yoga 14s 2021**
+
+System: Arch Linux with Kernel 5.9.9-arch1-1
