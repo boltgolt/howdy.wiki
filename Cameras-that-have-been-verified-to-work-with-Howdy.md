@@ -113,3 +113,7 @@ Config changes: `device_path = /dev/video0`
 * **Lenovo Yoga 14s 2021**
 
 System: Arch Linux with Kernel 5.9.9-arch1-1
+
+* **Tuxedo Pulse 15**
+
+System: Manjaro Linux with Kernel 5.10.2-2-MANJARO and 5.9.16-1-MANJARO
