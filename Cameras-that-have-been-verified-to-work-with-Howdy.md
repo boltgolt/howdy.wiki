@@ -43,6 +43,14 @@ Using the IR-Camera required following [this guide](https://github.com/EmixamPP/
 
 Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 
+* **Lenovo Yoga Slim 7(AMD) Integrated IR Camera**
+
+System: Ubuntu 20.10 with Kernel 5.8.0-7630-generic
+
+Using the IR-Camera required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter) to enable the IR-Blaster.
+
+Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
+
 * **Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)**
 
 System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
