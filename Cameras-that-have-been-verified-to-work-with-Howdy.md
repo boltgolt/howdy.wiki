@@ -81,6 +81,12 @@ System: Manjaro Cinnamon with Kernel 5.7.0-3-MANJARO
 
 Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 
+* **Dell XPS 15 9500 (2020) Integrated Web Camera**
+
+System: Pop!_OS with Kernel 5.8.0-7642-generic
+
+Config changes: `device_path = /dev/video2`
+
 * **Dell Latitude 5401 Integrad Web Camera**
 
 System: Ubuntu 20.04 LTS with 5.4.0-37-generic
