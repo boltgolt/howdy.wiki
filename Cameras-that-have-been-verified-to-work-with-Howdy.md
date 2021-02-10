@@ -84,7 +84,9 @@ Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 * **Logitech HD Pro Webcam C920**
 
 System: NixOS with Kernel 5.6.19
+
 Hardware: Dell XPS 13 9300 (2020)
+
 Config changes: device_path = /dev/video4 (since XPS 13 internal camera is /dev/video2)
 
 * **Dell XPS 15 9500 (2020) Integrated Web Camera**
@@ -137,4 +139,5 @@ System: Arch Linux with Kernel 5.9.9-arch1-1
 * **Tuxedo Pulse 15**
 
 System: Manjaro Linux with Kernel 5.10.2-2-MANJARO and 5.9.16-1-MANJARO
+
 Config changes: device_path = /dev/video2
