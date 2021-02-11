@@ -141,3 +141,9 @@ System: Arch Linux with Kernel 5.9.9-arch1-1
 System: Manjaro Linux with Kernel 5.10.2-2-MANJARO and 5.9.16-1-MANJARO
 
 Config changes: device_path = /dev/video2
+
+* **System76 Lemur Pro (lemp10)**
+
+System: Pop!_OS 20.10 with Kernel 5.8.0-7630-generic
+
+Config changes: device_path = /dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._Chicony_USB2.0_Camera-video-index0
