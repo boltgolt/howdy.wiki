@@ -43,6 +43,14 @@ Using the IR-Camera required following [this guide](https://github.com/EmixamPP/
 
 Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 
+* **Lenovo Thinkpad T14 (AMD) IMC Networks Integrated IR Camera (13d3:5406)**
+
+System: Debian Bullseye with kernel 5.10.0-3-amd64
+
+Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
+
+Using the IR-Camera required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter) (without changing the values .c file) to enable the IR-Blaster.
+
 * **Lenovo Yoga Slim 7(AMD) Integrated IR Camera**
 
 System: Ubuntu 20.10 with Kernel 5.8.0-7630-generic
