@@ -155,3 +155,9 @@ Config changes: device_path = /dev/video2
 System: Pop!_OS 20.10 with Kernel 5.8.0-7630-generic
 
 Config changes: device_path = /dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._Chicony_USB2.0_Camera-video-index0
+
+* **Tongfang PF4NU1F Integrated IR Camera**
+
+System: Ubuntu 20.10 with Kernel 5.8.0-45-generic
+
+Config changes: `device_path = /dev/video2`, `frame_width = 640`, `frame_height = 360`
