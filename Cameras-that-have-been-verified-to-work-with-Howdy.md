@@ -161,3 +161,11 @@ Config changes: device_path = /dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._Chic
 System: Ubuntu 20.10 with Kernel 5.8.0-45-generic
 
 Config changes: `device_path = /dev/video2`, `frame_width = 640`, `frame_height = 360`
+
+* **Dell Latitue E6430 Integrated IR Camera**
+
+System: Ubuntu 20.04.2 LTS with Kernel 5.8.0-49-generic
+
+Config changes: `device_path = /dev/v4l/by-id/usb-001BFCEB8109-D11A-022427_Laptop_Integrated_Webcam_E4HD-video-index0`
+        or
+                `device_path = /dev/video0`
