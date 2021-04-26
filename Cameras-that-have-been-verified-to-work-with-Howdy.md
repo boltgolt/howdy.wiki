@@ -169,3 +169,9 @@ System: Ubuntu 20.04.2 LTS with Kernel 5.8.0-49-generic
 Config changes: `device_path = /dev/v4l/by-id/usb-001BFCEB8109-D11A-022427_Laptop_Integrated_Webcam_E4HD-video-index0`
         or
                 `device_path = /dev/video0`
+* **HP TrueVision FHD RGB-IR: HP Tr (usb-0000:00:14.0-5)**
+
+System: HP Spectre x360 - 15t Touch Laptop (2017 model), Ubuntu 20.04 with Kernel 5.8.0-50-generic, Ubuntu 21.04 with Kernel 5.11.0-16-generic
+
+Config changes: `device_path = /dev/video0`
+
