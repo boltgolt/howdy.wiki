@@ -176,9 +176,9 @@ v4l2-ctl --list-devices
 
 * **HP TrueVision FHD RGB-IR: HP Tr (usb-0000:00:14.0-5)**
 
-  System: HP Spectre x360 - 15t Touch Laptop (2017 model)
+  System: Ubuntu 20.04 with Kernel 5.8.0-50-generic, Ubuntu 21.04 with Kernel 5.11.0-16-generic
 
-  OS & Kernel: Ubuntu 20.04 with Kernel 5.8.0-50-generic, Ubuntu 21.04 with Kernel 5.11.0-16-generic
+  Hardware: HP Spectre x360 - 15t Touch Laptop (2017 model)
 
   Config changes: `device_path = /dev/video0`
 
