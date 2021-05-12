@@ -144,21 +144,32 @@ v4l2-ctl --list-devices
 
   System: Arch Linux with Kernel 5.9.9-arch1-1
 
-* **Tuxedo Pulse 15**
-
-  System: Manjaro Linux with Kernel 5.10.2-2-MANJARO and 5.9.16-1-MANJARO
-
-  Config changes: `device_path = /dev/video2`
-
 * **System76 Lemur Pro (lemp10)**
 
   System: Pop!_OS 20.10 with Kernel 5.8.0-7630-generic
 
   Config changes: `device_path = /dev/v4l/by-id/usb-Sonix_Technology_Co.__Ltd._Chicony_USB2.0_Camera-video-index0`
 
-* **Tongfang PF4NU1F Integrated IR Camera**
+* **TongFang PF4NU1F/PF5NU1G Integrated IR Camera**
 
-  System: Ubuntu 20.10 with Kernel 5.8.0-45-generic
+  Includes:
+    - Schenker VIA 15 Pro
+    - Tuxedo Pulse 14/15
+    - Mechrevo S2 Air
+    - Mechrevo CODE 01
+    - PCSpecialist/PCZ Fusion Pro 14"
+    - PCSpecialist/PCZ Fusion Pro IV 15"
+    - Eluktronics THINN 15
+    - Juno Aurora 15
+    - Skikk 15GRR1
+    - RaionBook UB1R (14")
+    - KDE Slimbook 14"/15"
+    - Slimbook Pro X 14"/15"
+    - among others...
+
+  Systems:
+    - Ubuntu 20.10 with Kernel 5.8.0-45-generic
+    - Ubuntu 20.04.2 LTS with Kernel 5.8.0-50-generic
 
   Config changes: `device_path = /dev/video2`, `frame_width = 640`, `frame_height = 360`
 
