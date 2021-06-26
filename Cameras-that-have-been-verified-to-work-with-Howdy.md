@@ -10,6 +10,12 @@ v4l2-ctl --list-devices
 
 * **HP Wide Vision FHD Camera**
 
+* **Razer Kiyo Pro**
+
+  System: Ubuntu 21.04
+
+  Config changes: `device_path = /dev/video2`
+
 * **[LilBit, RGB-IR Camera](https://www.amazon.de/dp/B071R6ZV7Q/ref=psdc_430210031_t1_B071RD1SXH) (external USB)** 
  
   System: Ubuntu 18.04 LTS + Kernel 4.19.27 (install required)
