@@ -1,12 +1,19 @@
 While Howdy **should work with almost all IR cameras** when running on an up-to-date system, the ones below have been verified by other users to work with Howdy.  
 
-If Howdy works for you but your camera is not on the list, please add it. You can run the following command to list all available webcams if you have V4L2 installed: 
+If Howdy works for you, but your camera is not on the list, please add it. You can run the following command to list all available webcams if you have V4L2 installed: 
 
 ```bash
 v4l2-ctl --list-devices
 ```
 
 ***
+* **Lenovo ThinkPad P15s Integrated Camera (2021)**
+
+  System: Ubuntu 21.04
+
+  Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
+
+  Config changes: `device_path = /dev/video2`
 
 * **HP Wide Vision FHD Camera**
 
