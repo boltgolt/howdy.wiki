@@ -206,3 +206,11 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video0`
 
+* **Mechrevo Umi Pro 3 Integrated IR Camera (usb-SunplusIT_Inc_HD_Webcam_01.00.00)**
+
+  System: Arch Linux with kernel 5.13.5-arch1-1
+
+  Hardware: Mechrevo Umi Pro 3 (i7-10875H + RTX 3060 edition)
+
+  Config changes: `device_path = /dev/video0` for visible light camera and `device_path = /dev/video2` for IR camera
+
