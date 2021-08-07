@@ -214,3 +214,10 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video0` for visible light camera and `device_path = /dev/video2` for IR camera
 
+* **[Anker PowerConf C300](https://uk.anker.com/products/a3361)**
+
+  System: Arch Linux with kernel 5.10.53-1
+
+  Driver: uvcvideo 1.1.1
+
+  Config changes: `device_path = /dev/video0`
