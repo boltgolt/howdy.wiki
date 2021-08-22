@@ -73,6 +73,14 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
 
+* **Lenovo IdeaPad 5 Pro Integrated IR Camera**
+
+  System: Fedora 34 with Kernel 5.13.12-200
+
+  Needed: [Linux Enable IR Emitter](https://github.com/EmixamPP/linux-enable-ir-emitter)
+
+  Config changes: `device_path = /dev/video2`
+
 * **Azurewave USB2.0 HD IR UVC WebCam (Asus Zenbook UX433FN)**
 
   System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
