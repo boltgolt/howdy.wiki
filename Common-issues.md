@@ -4,6 +4,7 @@ This page lists known solutions to common problems. If you have an solution to a
 
 - [Camera IR emitters not turning on (or turning off very quickly)](#camera-ir-emitters-not-turning-on)
 - [Lockscreen not unlocking](#lockscreen-not-unlocking)
+- [OpenCV warning messages](#opencv-warning)
 
 ## Known solutions
 
@@ -64,3 +65,7 @@ As reported in bug #28. In Mate/Cinnamon environments howdy may have problems ru
 > And set `no_confirmation` to `true`.
 >
 > It's crashing when sending the confirmation message, so disabling it makes the trick. :)
+
+---
+### Opencv Warning
+These warnings are not "serious", to disable them: you need to add the line `export OPENCV_LOG_LEVEL=ERROR` to your home `.bashrc` file (for example).
