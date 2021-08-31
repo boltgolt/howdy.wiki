@@ -25,6 +25,9 @@ Size: Discrete 340x340
 
 Experiment with these values by setting `frame_width` and `frame_height` in `sudo howdy config`.
 
+#### Install linux-enable-ir-emitter
+[linux-enable-ir-emitter](https://github.com/EmixamPP/linux-enable-ir-emitter) provides support for infrared cameras that are not directly supported (at the very least, the kernel must recognise your infrared camera). It can almost automatically, configure any infrared camera.
+
 ---
 ### Lockscreen not unlocking
 
