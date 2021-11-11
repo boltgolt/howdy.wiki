@@ -229,3 +229,19 @@ v4l2-ctl --list-devices
   Driver: uvcvideo 1.1.1
 
   Config changes: `device_path = /dev/video0`
+
+* **Lenovo Yoga S740 14IIL**
+
+  System: Manjaro Cinnamon with kernel 5.13.19-2-MANJARO and Pop_OS 19.10
+
+  Notes: For the IR LEDs to work you need to compile and install [chicony-ir-toggle](https://github.com/PetePriority/chicony-ir-toggle)
+
+  Config changes:
+```
+    [video]
+    # check if id matches with yours via `v4l2-ctl --list-devices`
+    device_path = /dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.2-video-index0
+    frame_width = 640
+    frame_height = 360
+    dark_threshold = 90
+```
