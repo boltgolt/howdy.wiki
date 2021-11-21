@@ -7,6 +7,14 @@ v4l2-ctl --list-devices
 ```
 
 ***
+* **Lenovo ThinkPad X1 Carbon Gen 9 Integrated Camera (2021)**
+
+  System: Ubuntu 20.04 LTS
+
+  Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
+
+  Config changes: `device_path = /dev/video2`
+
 * **Lenovo ThinkPad P15s Integrated Camera (2021)**
 
   System: Ubuntu 21.04
