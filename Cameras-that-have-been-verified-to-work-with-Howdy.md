@@ -161,7 +161,7 @@ v4l2-ctl --list-devices
 
 * **Razer Blade 15 Advance (2021) Integrated IR Camera**
   
-  System: Pop!_OS 21.10 with Kernel 5.15.8 and with Pop!_OS 20.04 LTS
+  System: Pop!_OS 21.10 with Kernel 5.15.8 and Pop!_OS 20.04 LTS
 
   Config changes: `device_path = /dev/video2`, `dark_threshold = 90`
 
