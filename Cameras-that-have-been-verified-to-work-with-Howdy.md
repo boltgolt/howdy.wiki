@@ -159,6 +159,12 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video2`, `frame_width = 360`, `frame_height = 360`, `ignore_closed_lid = false`,`dark_threshold = 80`
 
+* **Razer Blade 15 Advance (2021) Integrated IR Camera**
+  
+  System: Pop!_OS 21.10 with Kernel 5.15.8 and with Pop!_OS 20.04 LTS
+
+  Config changes: `device_path = /dev/video2`, `dark_threshold = 90`
+
 * **Microsoft LifeCam HD-3000**
 
   System: Manjaro with Kernel 5.8.6-1-MANJARO works out of the box. 
