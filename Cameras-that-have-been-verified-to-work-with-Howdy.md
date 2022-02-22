@@ -259,3 +259,9 @@ v4l2-ctl --list-devices
     frame_height = 360
     dark_threshold = 90
 ```
+
+* **ASUS ZenBook UX425EA Integrated IR Camera**
+
+  System: Ubuntu 21.10 with Kernel 5.13.0-28-generic
+
+  Config changes: `device_path = /dev/video2`, `dark_threshold = 100`
