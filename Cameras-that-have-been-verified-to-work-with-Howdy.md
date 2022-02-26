@@ -179,6 +179,8 @@ v4l2-ctl --list-devices
 
   System: Arch Linux with Kernel 5.9.9-arch1-1
 
+  Config changes: `device_path = /dev/video2`
+
 * **System76 Lemur Pro (lemp10)**
 
   System: Pop!_OS 20.10 with Kernel 5.8.0-7630-generic
