@@ -175,7 +175,7 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video0`
 
-* **Lenovo Yoga 14s 2021**
+* **Lenovo Yoga 14s 2021 Integrated IR Camera**
 
   System: Arch Linux with Kernel 5.9.9-arch1-1
 
