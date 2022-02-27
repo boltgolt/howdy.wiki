@@ -9,7 +9,7 @@ v4l2-ctl --list-devices
 ***
 * **Lenovo ThinkPad X1 Carbon Gen 9 Integrated Camera (2021)**
 
-  System: Ubuntu 20.04 LTS
+  System: Ubuntu 20.04 LTS, Fedora 34
 
   Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
 
