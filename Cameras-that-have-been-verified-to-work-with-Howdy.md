@@ -15,6 +15,12 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video2`
 
+* **Lenovo ThinkPad X1 Carbon Gen 6 Integrated Camera**
+
+  System: Pop!_OS 21.10
+
+  Config changes: `device_path = /dev/video2`
+
 * **Lenovo ThinkPad P15s Integrated Camera (2021)**
 
   System: Ubuntu 21.04
