@@ -279,3 +279,11 @@ v4l2-ctl --list-devices
   System: Ubuntu 20.04 LTS with kernel 5.11.0-43-generic
 
   Config changes: `device_path = /dev/v4l/by-id/usb-SunplusIT_Inc_Chicony_USB2.0_Camera_01.00.00-video-index0`
+
+* **Alienware x17 R2 (2022)**
+
+  System: Pop!_OS 22.04 LTS
+
+  Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
+
+  Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
