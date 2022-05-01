@@ -21,6 +21,12 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video2`
 
+* **Lenovo 500 FHD USB-C External Webcam [details](https://support.lenovo.com/sg/en/accessories/acc500143-lenovo-500-fhd-webcam-overview-and-service-parts)**
+
+  System: Ubuntu 20.04.4 LTS
+
+  Config changes: `device_path = /dev/video2`
+
 * **Lenovo ThinkPad P15s Integrated Camera (2021)**
 
   System: Ubuntu 21.04
