@@ -145,6 +145,12 @@ v4l2-ctl --list-devices
 
   Config changes: `device_path = /dev/video2`
 
+* **Dell XPS 15 2-in-1 9575 Integrated Web Camera**
+
+  System: Ubuntu 22.04
+
+  Config changes: `device_path = /dev/video2`
+
 * **Dell Latitude 5401 Integrad Web Camera**
 
   System: Ubuntu 20.04 LTS with 5.4.0-37-generic
