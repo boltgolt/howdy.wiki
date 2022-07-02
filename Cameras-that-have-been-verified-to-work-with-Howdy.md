@@ -93,6 +93,15 @@ v4l2-ctl --list-devices
 
   Using the IR-Camera required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter) (without changing the values in the .c file) to enable the IR-Blaster.
 
+* **Lenovo Thinkpad T14 gen 2 (Intel)**
+  Camera model: Acer, Inc Integrated Camera (5986:910c)
+
+  System: Fedora Linux 36 with kernel 5.18.7-200.fc36.x86_64
+  
+  Conifg changes: `device path = /dev/video2 (from none)`
+
+  Enabling the IR-Blaster required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter)
+
 * **Lenovo Yoga Slim 7(AMD) Integrated IR Camera**
 
   System: Ubuntu 20.10 with Kernel 5.8.0-7630-generic
