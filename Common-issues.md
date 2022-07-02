@@ -68,4 +68,9 @@ As reported in bug #28. In Mate/Cinnamon environments howdy may have problems ru
 
 ---
 ### Opencv Warning
-These warnings are not "serious", to disable them: you need to add the line `export OPENCV_LOG_LEVEL=ERROR` to your home `.bashrc` file (for example).
+These warnings are not "serious", to disable them you need to add the lines :
+```
+export OPENCV_LOG_LEVEL=0
+export OPENCV_VIDEOIO_PRIORITY_INTEL_MFX=0
+``` 
+to your home `.bashrc` file (for example).
