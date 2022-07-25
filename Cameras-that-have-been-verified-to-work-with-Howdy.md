@@ -316,3 +316,6 @@ v4l2-ctl --list-devices
   Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
 
   Config changes: `device_path = /dev/video2`, `dark_threshold = 80`, `frame_width = 640`, `frame_height = 360`
+
+* **Android IP Webcam**
+  * [Hoi](https://github.com/wmyfelix/Hoi)
