@@ -172,6 +172,12 @@ v4l2-ctl --list-devices
 
   System: Ubuntu 20.04 LTS with 5.4.0-37-generic
 
+* **Dell Latitude 5480 Integrad Web Camera**
+
+  System: Arch Linux with kernel 6.0.8-arch1-1
+
+  Config changes: `device_path = /dev/v4l/by-path/pci-0000:00:14.0-usb-0:5:1.2-video-index0`
+
 * **Logitech, Inc. Webcam C270** (non-IR camera)
 
   System: Ubuntu 19.10 with Kernel 5.3.0-generic
