@@ -46,6 +46,9 @@ v4l2-ctl --list-devices
 * XPS 15 9520 (2022) Integrated Web Camera**
   * System: Ubuntu 22.04 with Kernel 5.19.0-32-generic
   * Config changes: `device_path = /dev/v4l/by-path/pci-0000:00:14.0-usb-0:6:1.0-video-index0` or `device_path = /dev/v4l/by-path/pci-0000:00:14.0-usb-0:6:1.2-video-index0`. Either camera works, but you may need to rerun `sudo howdy add` after switching cameras.
+* XPS 13 9300 (2020) Integrated Web Camera
+  * System: Ubuntu 22.10 with Kernel 5.19.0-35-generic
+  * Config changes: `devices_path = /dev/v4l/by-path/pci-0000:00:14.0-usb-0:9:1.2-video-index0`
 
 ## HP
 * Envy x360 bp108ng
