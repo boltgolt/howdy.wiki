@@ -196,3 +196,5 @@ v4l2-ctl --list-devices
 * Razer Kiyo Pro
   * System: Ubuntu 21.04
   * Config changes: `device_path = /dev/video2`
+* Dell UltraSharp Webcam WB7022
+  * System: Kubuntu 22.10
