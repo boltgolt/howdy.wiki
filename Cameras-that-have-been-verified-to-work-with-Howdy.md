@@ -24,7 +24,7 @@ v4l2-ctl --list-devices
   * System: Ubuntu 20.04 with Kernel 5.4.0-33-generic
 * Latitude 5290 2-in-1 Integrated IR Camera
   * System: Fedora 39 Workstation with kernel 6.5.9-300.fc39.x86_64
-  * Config changes: `device_path = /dev/video2`, `dark_threshold = 100`
+  * Config changes: `device_path = /dev/video4`
 * Latitude 5401 Integrad Web Camera**
   * System: Ubuntu 20.04 LTS with 5.4.0-37-generic
 * Latitude 5480 Integrad Web Camera**
