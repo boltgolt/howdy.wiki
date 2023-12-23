@@ -167,6 +167,9 @@ v4l2-ctl --list-devices
   * System: Pop!_OS 22.04 LTS
   * Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
   * Config changes: `device_path = /dev/video2`, `dark_threshold = 80`, `frame_width = 640`, `frame_height = 360`
+* Samsung Galaxy Book np750xda
+  * System: Debian testing (kernel 6.1)
+  * Config changes: `device_path = /dev/video0`
 
 # External Webcams
 * [Anker PowerConf C300](https://uk.anker.com/products/a3361)
