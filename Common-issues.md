@@ -103,6 +103,7 @@ A solution to this problem could be to manually create the folder:
 sudo mkdir /usr/lib64/security/howdy/snapshots
 ```
 
+
 ### Not working after Suspending/Hibernating with lid closed
 
 (tested with Kubuntu 22.04)
