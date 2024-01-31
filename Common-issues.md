@@ -102,3 +102,10 @@ A solution to this problem could be to manually create the folder:
 ```sh
 sudo mkdir /usr/lib64/security/howdy/snapshots
 ```
+
+### Not working after Suspending/Hibernating with lid closed
+
+(tested with Kubuntu 22.04)
+When system wakes up from suspend or hibernation after I closed the lid (I set this as trigger for suspend-to-hibernate) Howdy isn't working anymore. Other that that its working flawlessly.
+
+To solve just change `ignore_closed_lid = true`true` to `ignore_closed_lid = false` in `/usr/lib/security/howdy/config.ini` and reboot.
