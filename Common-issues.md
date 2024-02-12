@@ -82,8 +82,12 @@ sudo chmod -R 755 /lib/security/howdy/
 ---
 ### Opencv Warning
 
-These warnings are not serious, to disable them add the lines to your home `.bashrc` file or equivalent:
+These warnings are not serious, to disable them add the following lines to your home `.bashrc` file:
 
+```
+sudo nano .bashrc
+``` 
+then add:
 ```
 export OPENCV_LOG_LEVEL=0
 export OPENCV_VIDEOIO_PRIORITY_INTEL_MFX=0
