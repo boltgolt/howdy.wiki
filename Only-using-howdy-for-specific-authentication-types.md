@@ -23,7 +23,7 @@ sudo nano /etc/pam.d/sudo
 Here we add the following line just before the first `@include` statement.
 
 ```
-auth       sufficient   /lib/pam_howdy.so
+auth       sufficient   pam_howdy.so
 ```
 
 This tells the PAM that howdy is an authentication module, and that Howdy recognizing you is enough to login. You can swap `sufficient` with other PAM keywords if you want to setup Howdy as 2FA.
