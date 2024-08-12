@@ -1,1 +1,0 @@
-dose not work with kali on asus laptop and also on surface pro 9, please solve problems and update your program
