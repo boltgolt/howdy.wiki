@@ -16,6 +16,9 @@ v4l2-ctl --list-devices
 * ZenBook UX425EA Integrated IR Camera
   * System: Ubuntu 21.10 with Kernel 5.13.0-28-generic
   * Config changes: `device_path = /dev/video2`, `dark_threshold = 100`
+* ASUS Zenbook Pro 14 OLED (UX6404)
+  * System: Ubuntu 21.10 with Kernel 5.13.0-28-generic
+  * Config changes: `device_path = /dev/video2`, `dark_threshold = 100`
 
 ## Dell
 * Inspiron 7370 Integrated IR Camera** 
