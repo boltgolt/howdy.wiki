@@ -102,6 +102,10 @@ v4l2-ctl --list-devices
 * ThinkPad X1 Carbon Gen 6 Integrated Camera
   * System: Pop!_OS 21.10
   * Config changes: `device_path = /dev/video2`
+* ThinkPad X1 Carbon Gen 8 Integrated Camera (2020)
+  * System: Nobara 41
+  * Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
+  * Config changes: `device_path = /dev/video3`, `dark_threshold=80`
 * ThinkPad X1 Carbon Gen 9 Integrated Camera (2021)
   * System: Ubuntu 20.04 LTS, Fedora 34
   * Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
