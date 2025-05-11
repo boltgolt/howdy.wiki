@@ -103,7 +103,7 @@ v4l2-ctl --list-devices
   * System: Pop!_OS 21.10
   * Config changes: `device_path = /dev/video2`
 * ThinkPad X1 Carbon Gen 8 Integrated Camera (2020)
-  * System: Nobara 41
+  * System: Nobara 42
   * Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
   * Config changes: `device_path = /dev/video3`, `dark_threshold=80`
 * ThinkPad X1 Carbon Gen 9 Integrated Camera (2021)
