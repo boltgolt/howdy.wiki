@@ -189,6 +189,9 @@ v4l2-ctl --list-devices
   * System: openSUSE Tumbleweed with Kernel 5.1.5-1-default
 * BisonCam,NB Pro: BisonCam,NB Pr (non-IR camera)
   * System: Ubuntu 18.04 with Kernel 5.3.0-generic
+* Elgato Facecam: Elgato Facecam
+  * System: Manjaro Linux 25.0.3 Zetar x86_64 
+  * Config changes: `device_path = /dev/video0`
 * Lenovo 500 FHD USB-C External Webcam [details](https://support.lenovo.com/sg/en/accessories/acc500143-lenovo-500-fhd-webcam-overview-and-service-parts)**
   * System: Ubuntu 20.04.4 LTS
   * Config changes: `device_path = /dev/video2`
