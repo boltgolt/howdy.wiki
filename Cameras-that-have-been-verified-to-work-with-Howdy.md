@@ -19,6 +19,9 @@ v4l2-ctl --list-devices
 * ASUS Zenbook Pro 14 OLED (UX6404)
   * System: Ubuntu 21.10 with Kernel 5.13.0-28-generic
   * Config changes: `device_path = /dev/video2`, `dark_threshold = 100`
+* Proart P16
+  * System: Ubuntu 25.04 with Kernel 6.15.1-061501-generic
+  * Config changes: `device_path = /dev/video2`
 
 ## Dell
 * Inspiron 7370 Integrated IR Camera** 
