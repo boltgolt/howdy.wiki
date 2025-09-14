@@ -85,6 +85,10 @@ v4l2-ctl --list-devices
   * Config changes: `device_path = /dev/video2`, `dark_threshold = 80`, `force_mjpeg = true`
 * ThinkPad P52 Integrated Camera (2019)
   * System: Ubuntu 19.04 with Kernel 5.0.0-13-generic
+* ThinkPad P53 Integrated Camera (2020)
+  * System: Arch Linux with kernel 6.16.7-arch-1
+  * Using the IR-Camera required following [this guide](https://github.com/EmixamPP/linux-enable-ir-emitter) to enable the IR-Blaster.
+  * Config changes: `device_path = /dev/video2`
 * Thinkpad T14 (AMD) IMC Networks Integrated IR Camera (13d3:5406)
   * System: Debian Bullseye with kernel 5.10.0-3-amd64
   * Config changes: `device_path = /dev/video2`, `dark_threshold = 80`
