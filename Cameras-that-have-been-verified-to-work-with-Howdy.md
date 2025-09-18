@@ -22,6 +22,9 @@ v4l2-ctl --list-devices
 * Proart P16
   * System: Ubuntu 25.04 with Kernel 6.15.1-061501-generic
   * Config changes: `device_path = /dev/video2`
+* Zenbook S 16 (UM5606WA)
+  * System: Arch Linux with Kernel 6.16.7-arch1-1
+  * Config changes: `device_path = /dev/video2`
 
 ## Dell
 * Inspiron 7370 Integrated IR Camera** 
