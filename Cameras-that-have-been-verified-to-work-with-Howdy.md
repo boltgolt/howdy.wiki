@@ -8,6 +8,11 @@ v4l2-ctl --list-devices
 
 ***
 # Integrated Webcams
+## Framework
+* Framework Laptop 13 (1st gen camera module)
+  - Arch Linux
+  - Ryzen 5 7640U
+  - DIY edition
 ## Asus
 * ASUS ZenBook Flip 15 Q507IQ HD IR UVC WebCam
   - System: ZorinOS 16.1
