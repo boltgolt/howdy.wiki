@@ -2,6 +2,7 @@ This page lists known solutions to common problems. If you have an solution to a
 
 ## Issues
 
+- [Error when installing](#error-when-installing)
 - [Error while running the add or test command](#error-when-trying-to-add-a-face-model)
 - [Camera IR emitters not turning on (or turning off very quickly)](#camera-ir-emitters-not-turning-on)
 - [Lockscreen not unlocking](#lockscreen-not-unlocking)
@@ -9,6 +10,12 @@ This page lists known solutions to common problems. If you have an solution to a
 - [Nothing shows up on Fedora when `sudo`ing or logging in](#nothing-shows-up-on-fedora)
 
 ## Known solutions
+
+### Error when installing
+
+#### `dlib` can't be found
+
+You might get an error message saying `try pip3 show dlib` when trying to use `howdy`. To solve this, it is best to exit any virtual environment that you might be in and run the command `pip install --break-system-packages dlib`. Only do this if you are sure about what you are doing because in some circumstances, this may break your system Python installation but in most cases it should be fine.
 
 ### Error when trying to add a face model
 
