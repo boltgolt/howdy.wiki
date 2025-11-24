@@ -84,6 +84,10 @@ v4l2-ctl --list-devices
   * System: Fedora 34 with Kernel 5.13.12-200
   * Needed: [Linux Enable IR Emitter](https://github.com/EmixamPP/linux-enable-ir-emitter)
   * Config changes: `device_path = /dev/video2`
+* ThinkBook 16 G7 ARP
+  * System: CachyOS with Kernel 6.18.0-rc6-1-cachyos-rc
+  * Needed: [Linux Enable IR Emitter](https://github.com/EmixamPP/linux-enable-ir-emitter)
+  * Config changes: `device_path = /dev/video2`
 * ThinkPad P15s Integrated Camera (2021)
   * System: Ubuntu 21.04
   * Needed: activate [IR camera](https://github.com/EmixamPP/linux-enable-ir-emitter)
