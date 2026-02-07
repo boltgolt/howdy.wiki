@@ -56,6 +56,13 @@ Size: Discrete 340x340
 
 Experiment with these values by setting `frame_width` and `frame_height` in `sudo howdy config`.
 
+You could also have the wrong video device in the config.ini. Using the linux-enable-ir-emitter, you can determine the right one.
+For example:
+```
+$ ~/.local/bin/linux-enable-ir-emitter --grey-devices
+/dev/video2
+```
+
 #### Install linux-enable-ir-emitter
 [linux-enable-ir-emitter](https://github.com/EmixamPP/linux-enable-ir-emitter) provides support for infrared cameras that are not directly supported (at the very least, the kernel must recognise your infrared camera). It can almost automatically, configure any infrared camera.
 
