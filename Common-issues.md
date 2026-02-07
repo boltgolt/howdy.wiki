@@ -62,6 +62,15 @@ For example:
 $ ~/.local/bin/linux-enable-ir-emitter --grey-devices
 /dev/video2
 ```
+Then determine the device by path for that using V4l2-ctl and add that to `sudo howdy config`.
+```
+$ ls -l /dev/v4l/by-path/
+total 0
+lrwxrwxrwx 1 root root 12 Feb  4 23:34 pci-0000:00:14.0-usb-0:1:1.0-video-index0 -> ../../video0
+lrwxrwxrwx 1 root root 12 Feb  4 23:34 pci-0000:00:14.0-usb-0:1:1.0-video-index1 -> ../../video1
+lrwxrwxrwx 1 root root 12 Feb  4 23:34 pci-0000:00:14.0-usb-0:1:1.2-video-index0 -> ../../video2
+lrwxrwxrwx 1 root root 12 Feb  4 23:34 pci-0000:00:14.0-usb-0:1:1.2-video-index1 -> ../../video3
+```
 
 #### Install linux-enable-ir-emitter
 [linux-enable-ir-emitter](https://github.com/EmixamPP/linux-enable-ir-emitter) provides support for infrared cameras that are not directly supported (at the very least, the kernel must recognise your infrared camera). It can almost automatically, configure any infrared camera.
