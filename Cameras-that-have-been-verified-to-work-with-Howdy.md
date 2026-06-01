@@ -30,6 +30,9 @@ v4l2-ctl --list-devices
 * Zenbook S 16 (UM5606WA)
   * System: Arch Linux with Kernel 6.16.7-arch1-1
   * Config changes: `device_path = /dev/video2`
+* ROG Zephyrus G16 (2025) (GU605CR)
+  * System: Arch Linux with Kernel 7.0.10-2-cachyos
+  * Config changes: 'device_path = /dev/video2', 'dark_threshold = 100', 'certainty = 3.8'
 
 ## Dell
 * Inspiron 7370 Integrated IR Camera** 
